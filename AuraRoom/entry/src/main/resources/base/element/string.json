@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "流光书房 AuraRoom：HarmonyOS 7 沉浸光感视觉实验"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "用 ArkUI 渐变、模糊、阴影和本地节律做一间会呼吸的夜间书房"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "流光书房"
+    }
+  ]
+}
